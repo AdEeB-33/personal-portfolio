@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Mohammed Adeeb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="1.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-hex">⬡</span>
+        <span class="brand-text">ADEEB<span class="accent">.DEV</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="arsenal.html" class="nav-link">Tech Arsenal</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="lab.html" class="nav-link">Pipeline Lab</a>
+        <a href="journey.html" class="nav-link">LinkedIn &amp; Journey</a>
+        <a href="cli.html" class="nav-link">CLI Shell</a>
+        <a href="contact.html" class="nav-link nav-cta active">Hire / Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="section page-main">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">// 06. DIRECT UPLINK</span>
+        <h1 class="section-title">Initiate <span class="accent">Connection</span></h1>
+        <p class="section-sub">All messages dispatch directly to <strong>2023nitsgr207@nitsri.ac.in</strong>.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="info-card">
+            <span class="info-label">OFFICIAL NIT EMAIL</span>
+            <div class="info-val-row">
+              <strong>2023nitsgr207@nitsri.ac.in</strong>
+              <button class="copy-mini" data-copy="2023nitsgr207@nitsri.ac.in">Copy</button>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-label">DIRECT PHONE / WHATSAPP</span>
+            <div class="info-val-row">
+              <strong>+91 77808 09123</strong>
+              <button class="copy-mini" data-copy="+91 77808 09123">Copy</button>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-label">BASE COORDINATES</span>
+            <strong>Banihal, District Ramban, Jammu &amp; Kashmir • NIT Srinagar</strong>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form reveal">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" required placeholder="Recruiter / Collaborator Name" />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input type="email" id="sender-email" name="email" required placeholder="you@company.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="sender-subject">Subject</label>
+            <input type="text" id="sender-subject" name="_subject" required placeholder="Internship Opportunity / Project Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="5" required placeholder="Write your message for Mohammed Adeeb..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <span>Transmit Message to 2023nitsgr207@nitsri.ac.in</span>
+          </button>
+          <p class="form-note" id="form-status-note">Instant delivery via encrypted HTTPS relay.</p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>MOHAMMED ADEEB</strong> • Banihal, Ramban, Jammu &amp; Kashmir • NIT Srinagar</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="journey.html">LinkedIn &amp; Journey</a>
+        <a href="cli.html">CLI Shell</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="1.js"></script>
+</body>
+</html>

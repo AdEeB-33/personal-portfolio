@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkedIn &amp; Journey | Mohammed Adeeb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="1.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-hex">⬡</span>
+        <span class="brand-text">ADEEB<span class="accent">.DEV</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="arsenal.html" class="nav-link">Tech Arsenal</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="lab.html" class="nav-link">Pipeline Lab</a>
+        <a href="journey.html" class="nav-link active">LinkedIn &amp; Journey</a>
+        <a href="cli.html" class="nav-link">CLI Shell</a>
+        <a href="contact.html" class="nav-link nav-cta">Hire / Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="section page-main">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">// 04. NETWORK &amp; MILESTONES</span>
+        <h1 class="section-title">LinkedIn Profile &amp; <span class="accent">Journey</span></h1>
+      </div>
+
+      <div class="journey-grid">
+        <div class="linkedin-card tilt-card reveal">
+          <div class="li-banner">
+            <span class="li-badge">in • VERIFIED PROFILE</span>
+          </div>
+          <div class="li-body">
+            <div class="li-avatar-wrap">
+              <img
+                id="li-photo"
+                src="1.jpeg"
+                alt="Mohammed Adeeb"
+                onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='profile.jpg';}else{this.style.display='none';}"
+              />
+            </div>
+            <h3>Mohammed Adeeb</h3>
+            <p class="li-headline">IT Undergraduate @ NIT Srinagar '27 | Data Engineer (Azure, Airflow, PySpark) | ML &amp; Full-Stack Backend Developer | 98+ %ile JEE Mains Math</p>
+            <p class="li-loc">📍 Banihal, Ramban, Jammu &amp; Kashmir, India • National Institute of Technology Srinagar</p>
+
+            <div class="li-highlights">
+              <div><strong>Education:</strong> B.Tech Information Technology, NIT Srinagar (2023–2027)</div>
+              <div><strong>Leadership:</strong> Class Representative (CR), IT Department — NIT Srinagar</div>
+              <div><strong>Core Focus:</strong> Distributed ETL, Cloud Lakehouses, ML CI/CD (AWS/Azure), REST APIs</div>
+            </div>
+
+            <div class="li-actions">
+              <a href="https://www.linkedin.com/in/mohammed-adeeb-nit" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Connect on LinkedIn ↗</a>
+              <button id="copy-pitch-btn" class="btn btn-ghost btn-sm">📋 Copy Recruiter Summary</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <span class="t-dot"></span>
+            <div class="t-date">2023 — 2027 • SRINAGAR, J&amp;K</div>
+            <h4>B.Tech in Information Technology — NIT Srinagar</h4>
+            <p>Coursework in Data Structures &amp; Algorithms, Database Systems, Operating Systems, Computer Networks, Distributed Systems, and Supervised Machine Learning.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="t-dot"></span>
+            <div class="t-date">LEADERSHIP • NIT SRINAGAR</div>
+            <h4>Class Representative (CR) — IT Department</h4>
+            <p>Serving as the primary liaison between faculty and undergraduate peers, coordinating technical workshops, schedules, and departmental operations.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="t-dot"></span>
+            <div class="t-date">COMPETITIVE PROGRAMMING &amp; ACADEMICS</div>
+            <h4>98+ Percentile in JEE Mains Mathematics &amp; Active DSA Solver</h4>
+            <p>Solving complex graph, dynamic programming, and tree problems in C++ and Python on LeetCode (<code>mohammedadeeb17</code>).</p>
+          </div>
+          <div class="timeline-item">
+            <span class="t-dot"></span>
+            <div class="t-date">HOMETOWN ROOTS</div>
+            <h4>Banihal, District Ramban, Jammu &amp; Kashmir</h4>
+            <p>Representing the Pir Panjal &amp; Chenab Valley tech community, building scalable cloud, ML, and software engineering solutions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>MOHAMMED ADEEB</strong> • Banihal, Ramban, Jammu &amp; Kashmir • NIT Srinagar</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="cli.html">CLI Shell</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="1.js"></script>
+</body>
+</html>

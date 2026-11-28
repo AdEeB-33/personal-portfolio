@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Mohammed Adeeb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="1.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-hex">⬡</span>
+        <span class="brand-text">ADEEB<span class="accent">.DEV</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="arsenal.html" class="nav-link">Tech Arsenal</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="lab.html" class="nav-link">Pipeline Lab</a>
+        <a href="journey.html" class="nav-link">LinkedIn &amp; Journey</a>
+        <a href="cli.html" class="nav-link">CLI Shell</a>
+        <a href="contact.html" class="nav-link nav-cta">Hire / Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="section page-main">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">// 02. PRODUCTION SYSTEMS</span>
+        <h1 class="section-title">Featured <span class="accent">Engineering Builds</span></h1>
+        <p class="section-sub">Click <strong>Inspect Architecture</strong> on any system to open deep-dive design diagrams, deployment configs, and engineering trade-offs.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card tilt-card reveal">
+          <div class="project-top">
+            <span class="project-tag">DATA ENGINEERING • ORCHESTRATION</span>
+            <a href="https://github.com/AdEeB-33/etl-project" target="_blank" rel="noopener" class="repo-link">GitHub ↗</a>
+          </div>
+          <h3>NASA APOD Automated ETL Pipeline</h3>
+          <p>End-to-end daily batch ingestion extracting astronomical telemetry from NASA's REST API, transforming JSON via Airflow TaskFlow (<code>@task</code>), and executing idempotent PostgreSQL loads.</p>
+          <ul class="project-bullets">
+            <li>Containerized with <strong>Docker &amp; Astro Runtime</strong> for environment-agnostic reproducibility.</li>
+            <li>Enforced database idempotency via <code>ON CONFLICT (date) DO NOTHING</code> &amp; encrypted <code>PostgresHook</code> connections.</li>
+          </ul>
+          <div class="tech-pills">
+            <span>Apache Airflow</span><span>Python</span><span>PostgreSQL</span><span>Docker</span><span>Astro CLI</span>
+          </div>
+          <button class="btn-inspect" data-project="nasa">Inspect Architecture &amp; Code ❯</button>
+        </article>
+
+        <article class="project-card tilt-card reveal">
+          <div class="project-top">
+            <span class="project-tag">CLOUD LAKEHOUSE • MEDALLION</span>
+            <a href="https://github.com/AdEeB-33/big-data-project" target="_blank" rel="noopener" class="repo-link">GitHub ↗</a>
+          </div>
+          <h3>Olist E-Commerce Azure Data Platform</h3>
+          <p>Enterprise Medallion Architecture (Bronze / Silver / Gold) processing ~100,000 orders across polyglot sources: GitHub HTTP CSVs, relational MySQL, and NoSQL MongoDB.</p>
+          <ul class="project-bullets">
+            <li>Metadata-driven <strong>Azure Data Factory</strong> pipelines (<code>Lookup + ForEach</code>) with Service Principal OAuth2 auth.</li>
+            <li>PySpark cleaning &amp; MongoDB broadcast joins in <strong>Databricks</strong>; materialized Gold views via <strong>Synapse CETAS</strong>.</li>
+          </ul>
+          <div class="tech-pills">
+            <span>Azure Data Factory</span><span>Databricks</span><span>Synapse SQL</span><span>ADLS Gen2</span><span>PySpark</span>
+          </div>
+          <button class="btn-inspect" data-project="olist">Inspect Architecture &amp; Code ❯</button>
+        </article>
+
+        <article class="project-card tilt-card reveal">
+          <div class="project-top">
+            <span class="project-tag">FULL-STACK MVC • FINTECH &amp; GEO</span>
+            <a href="https://github.com/AdEeB-33/web-dev-project" target="_blank" rel="noopener" class="repo-link">GitHub ↗</a>
+          </div>
+          <h3>Natours Tour Booking &amp; REST Platform</h3>
+          <p>Production MVC web platform and REST API featuring JWT HTTP-only cookie authentication, role-based access control, geospatial radius search, and Stripe Checkout webhooks.</p>
+          <ul class="project-bullets">
+            <li>Layered OWASP defense: <code>Helmet</code>, rate-limiting, <code>mongo-sanitize</code>, <code>xss-clean</code>, and <code>hpp</code>.</li>
+            <li>Raw-body Stripe webhook signature verification + <code>Multer</code> &amp; <code>Sharp</code> image pipeline.</li>
+          </ul>
+          <div class="tech-pills">
+            <span>Node.js</span><span>Express</span><span>MongoDB</span><span>Stripe</span><span>JWT</span><span>Pug</span>
+          </div>
+          <button class="btn-inspect" data-project="natours">Inspect Architecture &amp; Code ❯</button>
+        </article>
+
+        <article class="project-card tilt-card reveal">
+          <div class="project-top">
+            <span class="project-tag">END-TO-END ML • DUAL-CLOUD CI/CD</span>
+            <a href="https://github.com/AdEeB-33/ml-project.git" target="_blank" rel="noopener" class="repo-link">GitHub ↗</a>
+          </div>
+          <h3>Student Exam Performance ML Pipeline</h3>
+          <p>Full 7-stage ML lifecycle predicting student test scores across 1,000 records (8 demographic &amp; academic features) with automated hyperparameter search and R² ≥ 0.6 quality gate.</p>
+          <ul class="project-bullets">
+            <li>Benchmarks <strong>7 Regressors</strong> (Random Forest, XGBoost, CatBoost, Gradient Boosting, AdaBoost, Decision Tree, Linear) &amp; serializes winner to <code>artifacts/model.pkl</code>.</li>
+            <li>Dual-cloud CI/CD deployment: <strong>AWS Elastic Beanstalk</strong> (<code>.ebextensions</code> + CodePipeline) &amp; <strong>Microsoft Azure Web App</strong> (GitHub Actions).</li>
+          </ul>
+          <div class="tech-pills">
+            <span>Python</span><span>scikit-learn</span><span>XGBoost</span><span>CatBoost</span><span>Flask</span><span>AWS &amp; Azure</span>
+          </div>
+          <button class="btn-inspect" data-project="ml">Inspect Architecture &amp; Cloud CI/CD ❯</button>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="arch-modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close Modal">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>MOHAMMED ADEEB</strong> • Banihal, Ramban, Jammu &amp; Kashmir • NIT Srinagar</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="arsenal.html">Tech Arsenal</a>
+        <a href="lab.html">Pipeline Lab</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="1.js"></script>
+</body>
+</html>

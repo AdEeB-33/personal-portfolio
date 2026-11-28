@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Arsenal | Mohammed Adeeb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="1.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-hex">⬡</span>
+        <span class="brand-text">ADEEB<span class="accent">.DEV</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="arsenal.html" class="nav-link active">Tech Arsenal</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="lab.html" class="nav-link">Pipeline Lab</a>
+        <a href="journey.html" class="nav-link">LinkedIn &amp; Journey</a>
+        <a href="cli.html" class="nav-link">CLI Shell</a>
+        <a href="contact.html" class="nav-link nav-cta">Hire / Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="section page-main">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">// 01. CAPABILITY MATRIX</span>
+        <h1 class="section-title">Interactive <span class="accent">Tech Arsenal</span></h1>
+        <p class="section-sub">Filter across full-stack engineering, distributed big-data systems, cloud lakehouses, and ML pipelines.</p>
+      </div>
+
+      <div class="filter-tabs reveal" id="skill-filters">
+        <button class="filter-btn active" data-filter="all">All Stack</button>
+        <button class="filter-btn" data-filter="data">Data Engineering</button>
+        <button class="filter-btn" data-filter="backend">Backend &amp; Security</button>
+        <button class="filter-btn" data-filter="cloud">Cloud &amp; DevOps</button>
+        <button class="filter-btn" data-filter="ml">ML &amp; Languages</button>
+      </div>
+
+      <div class="skills-grid" id="skills-grid"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>MOHAMMED ADEEB</strong> • Banihal, Ramban, Jammu &amp; Kashmir • NIT Srinagar</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="lab.html">Pipeline Lab</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="1.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLI Shell | Mohammed Adeeb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="1.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-hex">⬡</span>
+        <span class="brand-text">ADEEB<span class="accent">.DEV</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="arsenal.html" class="nav-link">Tech Arsenal</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="lab.html" class="nav-link">Pipeline Lab</a>
+        <a href="journey.html" class="nav-link">LinkedIn &amp; Journey</a>
+        <a href="cli.html" class="nav-link active">CLI Shell</a>
+        <a href="contact.html" class="nav-link nav-cta">Hire / Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="section page-main">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">// 05. DEVELOPER SHELL</span>
+        <h1 class="section-title">Interactive <span class="accent">Bash Terminal</span></h1>
+        <p class="section-sub">Type <code>help</code>, <code>whoami</code>, <code>location</code>, <code>projects</code>, <code>ml</code>, <code>skills</code>, <code>linkedin</code>, or <code>contact</code>.</p>
+      </div>
+
+      <div class="terminal-window reveal">
+        <div class="terminal-bar">
+          <span class="t-btn red"></span>
+          <span class="t-btn yellow"></span>
+          <span class="t-btn green"></span>
+          <span class="t-title">adeeb@nit-srinagar:~/banihal-portfolio$</span>
+        </div>
+        <div class="terminal-output" id="terminal-output">
+          <div>Welcome to <strong>ADEEB.OS Interactive Shell</strong>. Type <span class="accent">help</span> to view available commands.</div>
+        </div>
+        <form class="terminal-input-row" id="terminal-form">
+          <span class="t-prompt">adeeb@j&amp;k:~$</span>
+          <input type="text" id="terminal-input" placeholder="Enter command (e.g. whoami, ml, projects, location)..." autocomplete="off" autofocus />
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>MOHAMMED ADEEB</strong> • Banihal, Ramban, Jammu &amp; Kashmir • NIT Srinagar</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="lab.html">Pipeline Lab</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="1.js"></script>
+</body>
+</html>
